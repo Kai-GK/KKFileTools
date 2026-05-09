@@ -1,0 +1,7 @@
+# 运行时完整依赖（基础功能 + 可选功能）
+-r requirements-full.txt
+
+# 开发依赖
+pytest>=7.0.0
+black>=22.0.0
+flake8>=4.0.0 

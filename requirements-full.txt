@@ -1,0 +1,10 @@
+# Full runtime dependencies.
+-r requirements-base.txt
+
+# Optional feature dependencies.
+imagehash>=4.3.0
+rawpy>=0.18.0
+pillow-heif
+send2trash
+blake3
+piexif
